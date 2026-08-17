@@ -1,0 +1,291 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+  color: #222;
+}
+
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  min-height: 64px;
+  padding: 0 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar-brand a {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-links a {
+  font-size: 14px;
+  color: #374151;
+  text-decoration: none;
+}
+
+.navbar-links a:hover {
+  color: #1d4ed8;
+}
+
+.navbar-user {
+  font-size: 14px;
+  color: #555;
+}
+
+.logout-button {
+  border: none;
+  background: #dc2626;
+  color: white;
+
+  padding: 8px 14px;
+  border-radius: 5px;
+
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background: #b91c1c;
+}
+
+/* =========================
+   GENERAL PAGE CONTAINER
+========================= */
+
+.page-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+/* =========================
+   FORMS
+========================= */
+
+.form-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 28px;
+
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.form-container h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #1d4ed8;
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+  border: none;
+  border-radius: 5px;
+
+  padding: 10px 16px;
+
+  background: #1d4ed8;
+  color: white;
+
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================
+   JOB SEARCH
+========================= */
+
+.jobs-container {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-form input {
+  flex: 1;
+
+  padding: 10px 12px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+
+  font-size: 14px;
+}
+
+/* =========================
+   JOB CARDS
+========================= */
+
+.job-card {
+  background: white;
+
+  padding: 20px;
+  margin-bottom: 15px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+}
+
+.job-card h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.job-card p {
+  margin: 7px 0;
+  font-size: 14px;
+}
+
+.job-card a {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 12px 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .navbar-links {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .page-container,
+  .jobs-container {
+    margin: 25px auto;
+    padding: 0 15px;
+  }
+
+  .form-container {
+    margin: 25px auto;
+    padding: 20px;
+  }
+
+  .search-form {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
